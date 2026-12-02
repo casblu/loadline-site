@@ -1156,5 +1156,29 @@
   "addresstype": "town",
   "display": "St. Francisville, West Feliciana Parish, Louisiana, United States",
   "geocoded_on": "2026-11-28"
+ },
+ "Hohhot, Inner Mongolia Autonomous Region, China": {
+  "lat": 40.8184528,
+  "lon": 111.6601939,
+  "class": "boundary",
+  "type": "administrative",
+  "addresstype": "city",
+  "display": "呼和浩特市, 玉泉区 ᠢᠤᠢ ᠴᠢᠤᠸᠠᠨ ᠲᠣᠭᠣᠷᠢᠭ, 内蒙古自治区 ᠦᠪᠦᠷ ᠮᠣᠩᠭᠤᠯ ᠤᠨ ᠥᠪᠡᠷᠲᠡᠭᠡᠨ ᠵᠠᠰᠠᠬᠣ ᠣᠷᠣᠨ, 中国",
+  "geocoded_on": "2026-12-02"
+ },
+ "Yun Zhan Xi Jie, He Lin Ge Er Xian, Hu He Hao Te Shi, Nei Meng Gu Zi Zhi Qu, China, 010111": {
+  "none": true
+ },
+ "Yun Zhan Xi Jie, He Lin Ge Er Xian, Hu He Hao Te Shi, Nei Meng Gu Zi Zhi Qu, China, 010111, Horinger, Inner Mongolia, China": {
+  "none": true
+ },
+ "Horinger, Inner Mongolia, China": {
+  "lat": 40.2952478,
+  "lon": 111.9044975,
+  "class": "boundary",
+  "type": "administrative",
+  "addresstype": "county",
+  "display": "和林格尔县 ᠬᠣᠷᠢᠨᠭᠡᠷ ᠰᠢᠶᠠᠨ, 呼和浩特市, 内蒙古自治区 ᠦᠪᠦᠷ ᠮᠣᠩᠭᠤᠯ ᠤᠨ ᠥᠪᠡᠷᠲᠡᠭᠡᠨ ᠵᠠᠰᠠᠬᠣ ᠣᠷᠣᠨ, 011500, 中国",
+  "geocoded_on": "2026-12-02"
  }
 }
