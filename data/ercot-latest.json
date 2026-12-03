@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-02T04:39:18+00:00",
+ "fetched_at": "2026-12-03T05:13:10+00:00",
  "source": "ERCOT public dashboards (supply-demand.json, daily-prc.json)",
  "source_url": "https://www.ercot.com/gridmktinfo/dashboards",
- "source_updated_at": "2026-12-01 22:35:00-0600",
- "demand_mw": 49188,
- "capacity_mw": 75182,
- "interval_timestamp": "2026-12-01 22:35:00-0600",
- "prc_mw": "11,288",
+ "source_updated_at": "2026-12-02 23:10:00-0600",
+ "demand_mw": 48884,
+ "capacity_mw": 71795,
+ "interval_timestamp": "2026-12-02 23:10:00-0600",
+ "prc_mw": "15,495",
  "condition_title": "Normal Conditions",
  "condition_note": "There is enough power for current demand.",
  "eea_level": 0,
- "prc_updated_at": "2026-12-01 22:38:53-0600",
+ "prc_updated_at": "2026-12-02 23:12:53-0600",
  "note": "System-wide grid figures only. Data-center load is not metered separately in this feed."
 }
