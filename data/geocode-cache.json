@@ -1180,5 +1180,23 @@
   "addresstype": "county",
   "display": "和林格尔县 ᠬᠣᠷᠢᠨᠭᠡᠷ ᠰᠢᠶᠠᠨ, 呼和浩特市, 内蒙古自治区 ᠦᠪᠦᠷ ᠮᠣᠩᠭᠤᠯ ᠤᠨ ᠥᠪᠡᠷᠲᠡᠭᠡᠨ ᠵᠠᠰᠠᠬᠣ ᠣᠷᠣᠨ, 011500, 中国",
   "geocoded_on": "2026-12-02"
+ },
+ "Papillion, Nebraska, United States": {
+  "lat": 41.1544433,
+  "lon": -96.0422378,
+  "class": "boundary",
+  "type": "administrative",
+  "addresstype": "city",
+  "display": "Papillion, Sarpy County, Nebraska, 68046, United States",
+  "geocoded_on": "2026-12-04"
+ },
+ "Ulanqab, Inner Mongolia, China": {
+  "lat": 40.9902685,
+  "lon": 113.1315646,
+  "class": "boundary",
+  "type": "administrative",
+  "addresstype": "city",
+  "display": "乌兰察布市 ᠤᠯᠠᠭᠠᠨᠴᠠᠪ ᠬᠣᠲᠠ, 内蒙古自治区 ᠦᠪᠦᠷ ᠮᠣᠩᠭᠤᠯ ᠤᠨ ᠥᠪᠡᠷᠲᠡᠭᠡᠨ ᠵᠠᠰᠠᠬᠣ ᠣᠷᠣᠨ, 012000, 中国",
+  "geocoded_on": "2026-12-04"
  }
 }
