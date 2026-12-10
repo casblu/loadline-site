@@ -1198,5 +1198,11 @@
   "addresstype": "city",
   "display": "乌兰察布市 ᠤᠯᠠᠭᠠᠨᠴᠠᠪ ᠬᠣᠲᠠ, 内蒙古自治区 ᠦᠪᠦᠷ ᠮᠣᠩᠭᠤᠯ ᠤᠨ ᠥᠪᠡᠷᠲᠡᠭᠡᠨ ᠵᠠᠰᠠᠬᠣ ᠣᠷᠣᠨ, 012000, 中国",
   "geocoded_on": "2026-12-04"
+ },
+ "East Elliot Road & S Sossaman Rd, Arizona 85212": {
+  "none": true
+ },
+ "East Elliot Road & S Sossaman Rd, Arizona 85212, Mesa, Arizona, United States": {
+  "none": true
  }
 }
