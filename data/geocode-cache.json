@@ -1204,5 +1204,14 @@
  },
  "East Elliot Road & S Sossaman Rd, Arizona 85212, Mesa, Arizona, United States": {
   "none": true
+ },
+ "40193 TX 4, Starbase, TX 78521": {
+  "lat": 25.9623922,
+  "lon": -97.2707019,
+  "class": "highway",
+  "type": "secondary",
+  "addresstype": "secondary",
+  "display": "Boca Chica Boulevard, Starbase, Cameron County, Texas, United States",
+  "geocoded_on": "2026-12-30"
  }
 }
