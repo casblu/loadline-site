@@ -1213,5 +1213,14 @@
   "addresstype": "secondary",
   "display": "Boca Chica Boulevard, Starbase, Cameron County, Texas, United States",
   "geocoded_on": "2026-12-30"
+ },
+ "Piketon, Ohio, United States": {
+  "lat": 39.0681252,
+  "lon": -83.0143443,
+  "class": "boundary",
+  "type": "administrative",
+  "addresstype": "village",
+  "display": "Piketon, Seal Township, Pike County, Ohio, United States",
+  "geocoded_on": "2027-01-01"
  }
 }
